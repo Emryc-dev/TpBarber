@@ -1,0 +1,6 @@
+{
+  "name": "TP Barbara",
+  "description": "TP Barbara — Premier precision grooming studio and hair-care house in Douala, Cameroon. Book cuts, earn loyalty points, and explore daily grooming essentials.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
